@@ -1,0 +1,2847 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#0F172A">
+    <meta name="robots" content="index, follow">
+
+    <!-- SEO -->
+    <title>Ultra Link Argentina | Soluciones Tecnológicas Integrales</title>
+    <meta name="description" content="Soluciones tecnológicas integrales: desarrollo web, software a medida, IA, hosting, automatización y marketing digital. Desde 2008 transformando empresas.">
+    <meta name="keywords" content="desarrollo web argentina, software a medida, inteligencia artificial argentina, ecommerce, hosting, VPS, data center, automatización, bots, control de stock, redes sociales argentina">
+    <meta name="author" content="Ultra Link Argentina">
+
+    <!-- OG -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ultralinkargentina.com/">
+    <meta property="og:title" content="Ultra Link Argentina | Soluciones Tecnológicas Integrales">
+    <meta property="og:description" content="Transformamos tu empresa con tecnología: IA, desarrollo web, software, automatización, hosting y marketing digital.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:image:alt" content="Equipo tecnológico trabajando en soluciones digitales">
+    <meta property="og:locale" content="es_AR">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.ultralinkargentina.com/">
+    <meta property="twitter:title" content="Ultra Link Argentina | Soluciones Tecnológicas Integrales">
+    <meta property="twitter:description" content="Soluciones TI para empresas argentinas. IA, software, web, marketing, hosting y automatización.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Ultra Link Argentina S.A.",
+      "legalName": "Ultra Link Argentina Sociedad Anónima",
+      "url": "https://www.ultralinkargentina.com",
+      "logo": "https://ultralink.ar/logo.png",
+      "description": "Soluciones tecnológicas integrales y desarrollo de software.",
+      "foundingDate": "2008",
+      "foundingLocation": "Buenos Aires, Argentina",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Corrientes 2495",
+        "addressLocality": "Buenos Aires",
+        "addressRegion": "CABA",
+        "postalCode": "C1043",
+        "addressCountry": "AR"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+54-376-515-506",
+        "contactType": "Customer Service",
+        "availableLanguage": "Spanish",
+        "email": "ultralinkargentinacontacto@gmail.com"
+      }
+    }
+    </script>
+
+    <!-- Fonts y iconos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90' fill='%233B82F6'>⚡</text></svg>">
+
+    <!-- CSS COMPLETO MEJORADO -->
+    <style>
+/* =======================
+   RESET + VARIABLES
+======================= */
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+    --bg-primary:#0F172A;
+    --bg-secondary:#1E293B;
+    --bg-card:#334155;
+    --primary:#3B82F6;
+    --primary-dark:#2563EB;
+    --secondary:#8B5CF6;
+    --accent:#10B981;
+    --text-primary:#F1F5F9;
+    --text-secondary:#CBD5E1;
+    --text-muted:#94A3B8;
+    --border:#475569;
+    --radius-md:12px;
+    --radius-lg:16px;
+    --radius-xl:24px;
+    --shadow-md:0 4px 18px rgba(0,0,0,.3);
+    --shadow-lg:0 12px 40px rgba(0,0,0,.45);
+    --transition:all .3s ease;
+    --header-height:80px;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:var(--header-height);
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg-primary);
+    color:var(--text-primary);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* =======================
+   UTILIDADES
+======================= */
+.container{
+    width:100%;
+    max-width:1280px;
+    margin:0 auto;
+    padding:0 24px;
+}
+
+section{
+    padding:100px 0;
+    position:relative;
+}
+
+img{max-width:100%;display:block;height:auto}
+
+/* =======================
+   HEADER
+======================= */
+.main-header{
+    position:fixed;
+    top:0;left:0;width:100%;
+    height:var(--header-height);
+    background:rgba(15,23,42,.96);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border);
+    transition:var(--transition);
+    display:flex;
+    align-items:center;
+    z-index:1000;
+}
+.main-header.scrolled{
+    height:70px;
+    border-bottom-color:rgba(255,255,255,.1);
+    box-shadow:var(--shadow-md);
+}
+
+.header-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:100%;
+}
+
+/* LOGO */
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:white;
+    text-decoration:none;
+    transition:var(--transition);
+}
+.logo:hover{opacity:.85}
+
+.logo-icon{
+    width:44px;height:44px;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Poppins',sans-serif;
+    font-weight:900;font-size:20px;
+    border-radius:var(--radius-md);
+    box-shadow:0 4px 12px rgba(0,0,0,.25);
+}
+
+.logo-text{
+    font-size:26px;
+    font-family:'Poppins',sans-serif;
+    font-weight:800;
+    background:linear-gradient(135deg,var(--text-primary),var(--primary));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* NAV */
+.nav-links{
+    display:flex;gap:4px;
+    background:rgba(30,41,59,.55);
+    padding:10px;
+    border-radius:var(--radius-lg);
+    backdrop-filter:blur(6px);
+}
+
+.nav-link{
+    color:var(--text-secondary);
+    font-weight:600;
+    padding:10px 20px;
+    border-radius:var(--radius-md);
+    display:flex;align-items:center;
+    gap:8px;
+    text-decoration:none;
+    position:relative;
+    transition:var(--transition);
+    white-space:nowrap;
+}
+.nav-link:hover{
+    color:white;
+    background:rgba(59,130,246,.15);
+}
+.nav-link.active{
+    background:rgba(59,130,246,.2);
+    color:var(--primary);
+}
+
+/* =======================
+   MOBILE MENU
+======================= */
+.mobile-toggle{
+    display:none;
+    width:48px;height:48px;
+    border:1px solid var(--border);
+    background:rgba(30,41,59,.8);
+    border-radius:var(--radius-md);
+    color:white;
+    font-size:22px;
+    justify-content:center;
+    align-items:center;
+    transition:var(--transition);
+    cursor:pointer;
+}
+.mobile-toggle:hover{
+    border-color:var(--primary);
+}
+
+.mobile-menu{
+    position:fixed;
+    top:0;right:-100%;
+    width:320px;
+    height:100vh;
+    background:var(--bg-primary);
+    padding:110px 30px 40px;
+    border-left:1px solid var(--border);
+    box-shadow:var(--shadow-lg);
+    transition:right .4s ease;
+    z-index:999;
+    overflow-y:auto;
+}
+.mobile-menu.active{right:0}
+
+.mobile-menu-overlay{
+    position:fixed;
+    top:0;left:0;width:100%;height:100%;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(4px);
+    opacity:0;visibility:hidden;
+    transition:var(--transition);
+    z-index:998;
+}
+.mobile-menu-overlay.active{
+    opacity:1;visibility:visible;
+}
+
+.mobile-nav{
+    display:flex;flex-direction:column;gap:12px;
+}
+.mobile-nav-link{
+    padding:18px 20px;
+    border-radius:var(--radius-lg);
+    background:var(--bg-secondary);
+    text-decoration:none;
+    color:var(--text-secondary);
+    font-weight:600;
+    display:flex;gap:12px;
+    transition:var(--transition);
+}
+.mobile-nav-link:hover,
+.mobile-nav-link.active{
+    background:rgba(59,130,246,.15);
+    border:1px solid rgba(59,130,246,.3);
+    color:var(--primary);
+}
+
+/* =======================
+   HERO
+======================= */
+.hero-section{
+    padding-top:calc(var(--header-height) + 40px);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(180deg,var(--bg-primary),var(--bg-secondary));
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-section::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+    opacity:0.1;
+    z-index:1;
+}
+
+.hero-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+    position:relative;
+    z-index:2;
+}
+
+.hero-badge{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:12px 24px;
+    border-radius:var(--radius-xl);
+    background:rgba(59,130,246,.15);
+    color:var(--primary);
+    font-weight:bold;
+    border:1px solid rgba(59,130,246,.35);
+    margin-bottom:30px;
+    backdrop-filter:blur(10px);
+}
+
+.hero-title{
+    font-family:'Poppins',sans-serif;
+    font-size:clamp(38px,5vw,64px);
+    line-height:1.15;
+    margin-bottom:20px;
+}
+
+.hero-title span{
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero-description{
+    margin:24px 0 40px;
+    color:var(--text-secondary);
+    font-size:18px;
+    max-width:520px;
+    line-height:1.6;
+}
+
+.hero-actions{
+    display:flex;gap:20px;flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 28px;
+    border-radius:var(--radius-md);
+    font-weight:600;
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    transition:.25s ease;
+    border:none;
+    font-size:16px;
+    font-family:'Inter',sans-serif;
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+    color:white;
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(59,130,246,.3)}
+
+.btn-secondary{
+    background:transparent;
+    border:2px solid var(--border);
+    color:white;
+}
+.btn-secondary:hover{
+    border-color:var(--primary);
+    transform:translateY(-3px);
+}
+
+/* HERO IMAGE */
+.hero-visual img{
+    border-radius:var(--radius-xl);
+    box-shadow:var(--shadow-lg);
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    border:3px solid rgba(59,130,246,.3);
+}
+
+/* =======================
+   TRUST SECTION
+======================= */
+.trust-section{
+    background:var(--bg-secondary);
+    padding:80px 0;
+}
+
+.trust-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.trust-item{
+    background:var(--bg-card);
+    padding:30px;
+    border-radius:var(--radius-lg);
+    text-align:center;
+    transition:var(--transition);
+    border:1px solid var(--border);
+}
+
+.trust-item:hover{
+    transform:translateY(-5px);
+    border-color:var(--primary);
+    box-shadow:var(--shadow-md);
+}
+
+.trust-icon{
+    width:60px;
+    height:60px;
+    background:rgba(59,130,246,.15);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 20px;
+    font-size:24px;
+    color:var(--primary);
+}
+
+.trust-item h3{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.trust-item p{
+    color:var(--text-muted);
+    font-size:14px;
+}
+
+/* =======================
+   SECTION HEADER
+======================= */
+.section-header{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-tag{
+    display:inline-block;
+    padding:8px 20px;
+    background:rgba(59,130,246,.15);
+    color:var(--primary);
+    border-radius:var(--radius-xl);
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.section-title{
+    font-family:'Poppins',sans-serif;
+    font-size:clamp(32px,4vw,48px);
+    margin-bottom:20px;
+}
+
+.section-description{
+    color:var(--text-secondary);
+    font-size:18px;
+    max-width:600px;
+    margin:0 auto;
+    line-height:1.6;
+}
+
+/* =======================
+   SERVICES TABS - MEJORADO
+======================= */
+.services-section{
+    background:var(--bg-primary);
+}
+
+.services-tabs-scroll{
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+    padding:10px 0;
+    margin-bottom:40px;
+    scrollbar-width:none;
+    flex-wrap:nowrap;
+    justify-content:center;
+}
+.services-tabs-scroll::-webkit-scrollbar{display:none}
+
+.tab-btn{
+    padding:15px 20px;
+    background:var(--bg-secondary);
+    border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+    color:var(--text-secondary);
+    font-weight:600;
+    cursor:pointer;
+    transition:var(--transition);
+    white-space:nowrap;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    font-size:14px;
+    min-width:fit-content;
+    flex-shrink:0;
+}
+.tab-btn:hover{
+    border-color:var(--primary);
+    color:var(--primary);
+    background:rgba(59,130,246,.1);
+}
+.tab-btn.active{
+    background:rgba(59,130,246,.15);
+    border-color:var(--primary);
+    color:var(--primary);
+}
+
+#tabPanels{
+    background:var(--bg-secondary);
+    border-radius:var(--radius-xl);
+    padding:50px;
+    border:1px solid var(--border);
+    min-height:450px;
+}
+
+.tab-panel{
+    display:none;
+    animation:fadeIn 0.5s ease;
+}
+.tab-panel.active{
+    display:block;
+}
+
+@keyframes fadeIn {
+    from { opacity:0; transform:translateY(10px); }
+    to { opacity:1; transform:translateY(0); }
+}
+
+.tab-panel h3{
+    font-size:32px;
+    margin-bottom:20px;
+    color:var(--text-primary);
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.tab-panel p{
+    color:var(--text-secondary);
+    font-size:16px;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.tab-panel ul{
+    margin-left:20px;
+    margin-bottom:25px;
+}
+
+.tab-panel li{
+    color:var(--text-secondary);
+    font-size:15px;
+    line-height:1.6;
+    margin-bottom:10px;
+    position:relative;
+    padding-left:8px;
+}
+
+.tab-panel li:before{
+    content:"▶";
+    color:var(--primary);
+    font-size:12px;
+    position:absolute;
+    left:-15px;
+    top:2px;
+}
+
+.service-features{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    margin-top:30px;
+}
+
+.feature-item{
+    background:var(--bg-card);
+    padding:20px;
+    border-radius:var(--radius-md);
+    border:1px solid var(--border);
+    transition:var(--transition);
+}
+
+.feature-item:hover{
+    border-color:var(--primary);
+    transform:translateY(-3px);
+}
+
+.feature-item h4{
+    color:var(--primary);
+    margin-bottom:10px;
+    font-size:16px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.feature-item p{
+    font-size:14px;
+    margin:0;
+    color:var(--text-muted);
+}
+
+/* =======================
+   ALL SERVICES GRID
+======================= */
+.all-services-section{
+    background:var(--bg-secondary);
+    padding:100px 0;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.service-card{
+    background:var(--bg-card);
+    border-radius:var(--radius-lg);
+    padding:35px 30px;
+    text-align:center;
+    transition:var(--transition);
+    border:1px solid var(--border);
+    position:relative;
+    overflow:hidden;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    border-color:var(--primary);
+    box-shadow:var(--shadow-lg);
+}
+
+.service-card::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:4px;
+    background:linear-gradient(90deg,var(--primary),var(--secondary));
+}
+
+.service-icon{
+    width:70px;
+    height:70px;
+    background:rgba(59,130,246,.15);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 25px;
+    font-size:28px;
+    color:var(--primary);
+    transition:var(--transition);
+}
+
+.service-card:hover .service-icon{
+    background:var(--primary);
+    color:white;
+    transform:scale(1.1);
+}
+
+.service-card h3{
+    font-size:20px;
+    margin-bottom:15px;
+    color:var(--text-primary);
+}
+
+.service-card p{
+    color:var(--text-muted);
+    font-size:14px;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+.service-card .btn{
+    padding:10px 20px;
+    font-size:14px;
+}
+
+/* =======================
+   PROCESS SECTION
+======================= */
+.process-section{
+    background:var(--bg-primary);
+}
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.process-card{
+    background:var(--bg-card);
+    padding:40px 30px;
+    border-radius:var(--radius-lg);
+    text-align:center;
+    border:1px solid var(--border);
+    transition:var(--transition);
+    position:relative;
+}
+
+.process-card:hover{
+    transform:translateY(-5px);
+    border-color:var(--primary);
+    box-shadow:var(--shadow-md);
+}
+
+.process-number{
+    position:absolute;
+    top:-25px;
+    left:50%;
+    transform:translateX(-50%);
+    width:50px;
+    height:50px;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    font-size:20px;
+    color:white;
+    box-shadow:var(--shadow-md);
+}
+
+.process-card h3{
+    margin:20px 0 10px;
+    font-size:20px;
+    color:var(--text-primary);
+}
+
+.process-card p{
+    color:var(--text-muted);
+    font-size:14px;
+    line-height:1.5;
+}
+
+/* =======================
+   PORTFOLIO SECTION
+======================= */
+.portfolio-section{
+    background:var(--bg-secondary);
+}
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.portfolio-card{
+    background:var(--bg-card);
+    border-radius:var(--radius-lg);
+    overflow:hidden;
+    border:1px solid var(--border);
+    transition:var(--transition);
+    position:relative;
+}
+
+.portfolio-card:hover{
+    transform:translateY(-5px);
+    border-color:var(--primary);
+    box-shadow:var(--shadow-lg);
+}
+
+.portfolio-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:var(--transition);
+}
+
+.portfolio-card:hover img{
+    transform:scale(1.05);
+}
+
+.portfolio-card h4{
+    padding:20px 20px 10px;
+    font-size:20px;
+    color:var(--text-primary);
+}
+
+.portfolio-card > p{
+    padding:0 20px 15px;
+    color:var(--text-muted);
+    font-size:14px;
+    line-height:1.5;
+}
+
+/* Botón y detalle de proyecto */
+.portfolio-card .project-actions{
+    padding:0 20px 20px;
+    display:flex;
+    gap:10px;
+}
+
+.portfolio-card .project-actions .btn{
+    padding:10px 20px;
+    font-size:14px;
+}
+
+.project-detail{
+    display:none;
+    padding:20px;
+    color:var(--text-secondary);
+    font-size:14px;
+    line-height:1.6;
+    border-top:1px solid var(--border);
+    background:var(--bg-primary);
+    animation:fadeIn 0.3s ease;
+}
+.project-detail.active{
+    display:block;
+}
+
+.project-detail h5{
+    color:var(--primary);
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+.project-detail p{
+    margin-bottom:15px;
+}
+
+.project-detail ul{
+    margin-left:20px;
+    margin-bottom:15px;
+}
+
+.project-detail li{
+    margin-bottom:5px;
+    color:var(--text-secondary);
+}
+
+/* =======================
+   TESTIMONIALS SECTION
+======================= */
+.testimonials-section{
+    background:var(--bg-primary);
+    padding:80px 0;
+}
+
+.testimonial-card{
+    background:var(--bg-card);
+    padding:50px;
+    border-radius:var(--radius-xl);
+    text-align:center;
+    border:1px solid var(--border);
+    max-width:800px;
+    margin:0 auto;
+    position:relative;
+}
+
+.testimonial-card::before{
+    content:'"';
+    position:absolute;
+    top:20px;
+    left:30px;
+    font-size:80px;
+    color:var(--primary);
+    opacity:0.2;
+    font-family:serif;
+}
+
+.testimonial-card p{
+    font-size:20px;
+    font-style:italic;
+    margin-bottom:25px;
+    line-height:1.6;
+    color:var(--text-primary);
+}
+
+.testimonial-card h4{
+    color:var(--primary);
+    font-weight:600;
+    font-size:16px;
+}
+
+.testimonial-nav{
+    margin-top:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+.testimonial-nav button{
+    border:none;
+    border-radius:var(--radius-md);
+    padding:10px 20px;
+    background:var(--bg-secondary);
+    color:var(--text-secondary);
+    cursor:pointer;
+    font-size:14px;
+    transition:var(--transition);
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+.testimonial-nav button:hover{
+    background:var(--primary);
+    color:#fff;
+}
+
+#testimonial-counter{
+    font-size:14px;
+    color:var(--text-muted);
+    min-width:60px;
+    text-align:center;
+}
+
+/* =======================
+   CONTACT SECTION
+======================= */
+.contact-section{
+    background:var(--bg-secondary);
+}
+
+.contact-section h2{
+    text-align:center;
+    font-family:'Poppins',sans-serif;
+    font-size:36px;
+    margin-bottom:50px;
+    color:var(--text-primary);
+}
+
+#contactForm{
+    max-width:600px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+#contactForm input,
+#contactForm select,
+#contactForm textarea{
+    padding:16px 20px;
+    background:var(--bg-primary);
+    border:1px solid var(--border);
+    border-radius:var(--radius-md);
+    color:var(--text-primary);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    transition:var(--transition);
+}
+
+#contactForm input:focus,
+#contactForm select:focus,
+#contactForm textarea:focus{
+    outline:none;
+    border-color:var(--primary);
+    box-shadow:0 0 0 3px rgba(59,130,246,.1);
+}
+
+#contactForm textarea{
+    min-height:150px;
+    resize:vertical;
+}
+
+#contactForm button{
+    align-self:flex-start;
+    padding:16px 40px;
+    font-size:16px;
+}
+
+/* =======================
+   FOOTER
+======================= */
+.main-footer{
+    background:var(--bg-primary);
+    padding:60px 0 30px;
+    border-top:1px solid var(--border);
+}
+
+.footer-content{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+    margin-bottom:40px;
+}
+
+.footer-column h3{
+    color:var(--text-primary);
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.footer-column p{
+    color:var(--text-muted);
+    font-size:14px;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.footer-column ul{
+    list-style:none;
+}
+
+.footer-column ul li{
+    margin-bottom:10px;
+}
+
+.footer-column ul li a{
+    color:var(--text-muted);
+    text-decoration:none;
+    transition:var(--transition);
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.footer-column ul li a:hover{
+    color:var(--primary);
+}
+
+.footer-bottom{
+    text-align:center;
+    padding-top:30px;
+    border-top:1px solid var(--border);
+    color:var(--text-muted);
+    font-size:14px;
+}
+
+/* =======================
+   RESPONSIVE FIXES
+======================= */
+@media(max-width:1024px){
+    .hero-container{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:50px;
+    }
+    .hero-description{
+        margin:20px auto 40px;
+        max-width:90%;
+    }
+    
+    .trust-grid,
+    .process-grid,
+    .services-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+    
+    .portfolio-grid{
+        grid-template-columns:1fr;
+        max-width:600px;
+        margin:0 auto;
+    }
+    
+    .services-tabs-scroll{
+        justify-content:flex-start;
+        padding-bottom:15px;
+    }
+    
+    .footer-content{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:900px){
+    .nav-links{display:none}
+    .mobile-toggle{display:flex}
+    
+    .logo-text{
+        font-size:22px;
+    }
+}
+
+@media(max-width:768px){
+    section{
+        padding:70px 0;
+    }
+    
+    .trust-grid,
+    .process-grid,
+    .services-grid{
+        grid-template-columns:1fr;
+        max-width:400px;
+        margin:0 auto;
+    }
+    
+    .tab-btn{
+        padding:12px 18px;
+        font-size:13px;
+    }
+    
+    #tabPanels{
+        padding:30px;
+    }
+    
+    .tab-panel h3{
+        font-size:26px;
+    }
+    
+    .service-features{
+        grid-template-columns:1fr;
+    }
+    
+    .testimonial-card{
+        padding:30px;
+    }
+    
+    .testimonial-card p{
+        font-size:18px;
+    }
+    
+    .testimonial-nav{
+        flex-wrap:wrap;
+        gap:15px;
+    }
+}
+
+@media(max-width:600px){
+    .hero-title{
+        font-size:32px;
+        line-height:1.2;
+    }
+    
+    .hero-actions{
+        flex-direction:column;
+        gap:15px;
+    }
+    
+    .btn{
+        width:100%;
+        justify-content:center;
+        padding:16px 24px;
+    }
+    
+    .section-title{
+        font-size:28px;
+    }
+    
+    .tab-btn{
+        min-width:calc(50% - 10px);
+        justify-content:center;
+        text-align:center;
+    }
+    
+    .services-tabs-scroll{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    
+    #tabPanels{
+        padding:25px;
+    }
+    
+    #contactForm button{
+        width:100%;
+        justify-content:center;
+    }
+    
+    .portfolio-card .project-actions{
+        flex-direction:column;
+    }
+    
+    .portfolio-card .project-actions .btn{
+        width:100%;
+        justify-content:center;
+    }
+    
+    .footer-content{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:480px){
+    .hero-badge{
+        padding:10px 18px;
+        font-size:14px;
+    }
+    
+    .hero-description{
+        font-size:16px;
+    }
+    
+    .trust-item{
+        padding:25px;
+    }
+    
+    .process-card{
+        padding:35px 20px;
+    }
+    
+    .service-card{
+        padding:30px 20px;
+    }
+    
+    .testimonial-card{
+        padding:25px 20px;
+    }
+    
+    .testimonial-card p{
+        font-size:16px;
+    }
+}
+
+/* =======================
+   CHATBOT NEXUS - MEJORADO CON MENÚS VENDEDORES
+======================= */
+#nexusButton{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#8B5CF6,#7C3AED);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:30px;
+    cursor:pointer;
+    z-index:9999;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    transition:.3s;
+    border:none;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow:0 10px 30px rgba(139,92,246,.4); }
+    50% { box-shadow:0 15px 40px rgba(139,92,246,.6); }
+    100% { box-shadow:0 10px 30px rgba(139,92,246,.4); }
+}
+
+#nexusButton:hover{
+    transform:scale(1.1);
+    box-shadow:0 15px 40px rgba(139,92,246,.8);
+}
+
+#nexusWindow{
+    position:fixed;
+    bottom:120px;
+    right:30px;
+    width:380px;
+    height:550px;
+    background:var(--bg-secondary);
+    border-radius:20px;
+    box-shadow:var(--shadow-lg);
+    border:1px solid var(--border);
+    display:none;
+    flex-direction:column;
+    overflow:hidden;
+    z-index:9999;
+    transform-origin:bottom right;
+    animation:slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from { transform:scale(0.8); opacity:0; }
+    to { transform:scale(1); opacity:1; }
+}
+
+#nexusHeader{
+    padding:20px;
+    background:linear-gradient(135deg,#8B5CF6,#7C3AED);
+    color:white;
+    position:relative;
+}
+
+#nexusClose{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:var(--transition);
+}
+
+#nexusClose:hover{
+    background:rgba(255,255,255,.2);
+}
+
+#nexusMessages{
+    flex:1;
+    padding:20px;
+    overflow-y:auto;
+    background:var(--bg-primary);
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.nexus-message{
+    max-width:85%;
+    padding:12px 16px;
+    border-radius:15px;
+    word-wrap:break-word;
+    line-height:1.5;
+    animation:fadeIn 0.3s ease;
+}
+
+.nexus-bot{
+    background:var(--bg-card);
+    color:var(--text-primary);
+    align-self:flex-start;
+    border:1px solid var(--border);
+}
+
+.nexus-user{
+    background:var(--primary);
+    color:white;
+    align-self:flex-end;
+}
+
+.nexus-menu{
+    background:rgba(59,130,246,.1);
+    border:1px solid rgba(59,130,246,.3);
+    align-self:flex-start;
+    padding:15px;
+}
+
+.nexus-quick-buttons{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+    margin-top:10px;
+}
+
+.nexus-btn{
+    background:var(--bg-card);
+    border:1px solid var(--border);
+    color:var(--text-primary);
+    padding:10px;
+    border-radius:10px;
+    font-size:12px;
+    cursor:pointer;
+    transition:var(--transition);
+    text-align:center;
+}
+
+.nexus-btn:hover{
+    background:var(--primary);
+    color:white;
+    border-color:var(--primary);
+}
+
+#nexusInputContainer{
+    padding:15px;
+    background:var(--bg-secondary);
+    border-top:1px solid var(--border);
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+#nexusInput{
+    flex:1;
+    padding:12px 16px;
+    background:var(--bg-primary);
+    border:1px solid var(--border);
+    border-radius:10px;
+    color:var(--text-primary);
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+}
+
+#nexusInput:focus{
+    outline:none;
+    border-color:var(--primary);
+}
+
+#nexusSend{
+    background:var(--primary);
+    color:white;
+    border:none;
+    width:40px;
+    height:40px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:var(--transition);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+#nexusSend:hover{
+    background:var(--primary-dark);
+    transform:translateY(-2px);
+}
+
+@media(max-width:480px){
+    #nexusWindow{
+        width:calc(100% - 40px);
+        right:20px;
+        left:20px;
+        bottom:100px;
+        height:500px;
+    }
+    
+    #nexusButton{
+        right:20px;
+        bottom:20px;
+        width:60px;
+        height:60px;
+        font-size:26px;
+    }
+}
+    </style>
+
+</head>
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+
+            <a href="#inicio" class="logo">
+                <div class="logo-icon">UL</div>
+                <div class="logo-text">Ultra<span>Link</span></div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#inicio" class="nav-link active"><i class="fas fa-home"></i>Inicio</a>
+                <a href="#servicios" class="nav-link"><i class="fas fa-layer-group"></i>Servicios</a>
+                <a href="#todos-servicios" class="nav-link"><i class="fas fa-cogs"></i>Todos los Servicios</a>
+                <a href="#proceso" class="nav-link"><i class="fas fa-project-diagram"></i>Proceso</a>
+                <a href="#proyectos" class="nav-link"><i class="fas fa-folder-open"></i>Proyectos</a>
+                <a href="#testimonios" class="nav-link"><i class="fas fa-star"></i>Testimonios</a>
+                <a href="#contacto" class="nav-link"><i class="fas fa-envelope"></i>Contacto</a>
+            </nav>
+
+            <button class="mobile-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <aside class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="#inicio" class="mobile-nav-link active"><i class="fas fa-home"></i>Inicio</a>
+            <a href="#servicios" class="mobile-nav-link"><i class="fas fa-layer-group"></i>Servicios</a>
+            <a href="#todos-servicios" class="mobile-nav-link"><i class="fas fa-cogs"></i>Todos los Servicios</a>
+            <a href="#proceso" class="mobile-nav-link"><i class="fas fa-project-diagram"></i>Proceso</a>
+            <a href="#proyectos" class="mobile-nav-link"><i class="fas fa-folder-open"></i>Proyectos</a>
+            <a href="#testimonios" class="mobile-nav-link"><i class="fas fa-star"></i>Testimonios</a>
+            <a href="#contacto" class="mobile-nav-link"><i class="fas fa-envelope"></i>Contacto</a>
+        </nav>
+        <a href="#contacto" class="btn btn-primary" style="margin-top:40px; text-align:center; display:block; padding:16px 24px;"><i class="fas fa-rocket"></i> Solicitar Consultoría Gratis</a>
+    </aside>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+    <section class="hero-section" id="inicio">
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    <i class="fas fa-bolt"></i>
+                    +16 Años de Experiencia en Argentina
+                </div>
+
+                <h1 class="hero-title">
+                    Soluciones Tecnológicas <span>Integrales</span> para Empresas Argentinas
+                </h1>
+
+                <p class="hero-description">
+                    Desde 2008, Ultra Link Argentina desarrolla sitios web, software a medida, inteligencia artificial, automatización, infraestructura y marketing digital para empresas que buscan transformarse digitalmente.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#contacto" class="btn btn-primary"><i class="fas fa-rocket"></i>Consulta Gratuita</a>
+                    <a href="#todos-servicios" class="btn btn-secondary"><i class="fas fa-play-circle"></i>Ver Todos los Servicios</a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
+                    alt="Equipo tecnológico trabajando en Ultra Link Argentina">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================
+         TRUST
+    ========================== -->
+    <section class="trust-section">
+        <div class="container trust-grid">
+
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-handshake"></i></div>
+                <h3>Garantía de Satisfacción</h3>
+                <p>30 días en todos nuestros servicios</p>
+            </div>
+
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-headset"></i></div>
+                <h3>Soporte 24/7</h3>
+                <p>Siempre disponibles para tu empresa</p>
+            </div>
+
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-medal"></i></div>
+                <h3>Equipo Certificado</h3>
+                <p>45+ especialistas IT internacionales</p>
+            </div>
+
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-calendar-check"></i></div>
+                <h3>Desde 2008</h3>
+                <p>+16 años de trayectoria comprobada</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================
+         SERVICIOS PRINCIPALES (TABS)
+    ========================== -->
+    <section class="services-section" id="servicios">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Servicios Principales</span>
+                <h2 class="section-title">Soluciones Tecnológicas Integrales</h2>
+                <p class="section-description">Nuestros servicios más solicitados por empresas argentinas.</p>
+            </div>
+
+            <!-- TABS PRINCIPALES -->
+            <div class="services-tabs-scroll" id="serviceTabs">
+                <button class="tab-btn active" data-tab="desarrollo"> <i class="fas fa-code"></i> Desarrollo Web </button>
+                <button class="tab-btn" data-tab="software"> <i class="fas fa-robot"></i> Software & IA </button>
+                <button class="tab-btn" data-tab="automatizacion"> <i class="fas fa-cogs"></i> Automatización </button>
+                <button class="tab-btn" data-tab="infra"> <i class="fas fa-server"></i> Infraestructura </button>
+                <button class="tab-btn" data-tab="ecommerce"> <i class="fas fa-shopping-cart"></i> E-commerce </button>
+            </div>
+
+            <!-- TAB PANELS PRINCIPALES -->
+            <div id="tabPanels">
+
+                <!-- Desarrollo Web -->
+                <div class="tab-panel active" id="panel-desarrollo">
+                    <h3><i class="fas fa-code"></i> Desarrollo Web Profesional</h3>
+                    <p>Creamos sitios web y aplicaciones que convierten visitas en clientes. Optimizados para velocidad, SEO y experiencia de usuario.</p>
+                    <ul>
+                        <li>Landing pages de alta conversión para campañas específicas</li>
+                        <li>Sitios web corporativos administrables con panel personalizado</li>
+                        <li>Aplicaciones web SPA/PWA con arquitectura moderna</li>
+                        <li>SEO técnico avanzado y optimización Core Web Vitals</li>
+                        <li>Integración con APIs y sistemas externos</li>
+                        <li>Despliegue web con hosting optimizado</li>
+                    </ul>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <h4><i class="fas fa-mobile-alt"></i> Responsive Design</h4>
+                            <p>Diseños que se adaptan perfectamente a todos los dispositivos</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-bolt"></i> Alta Velocidad</h4>
+                            <p>Optimización para tiempos de carga menores a 2 segundos</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-shield-alt"></i> Seguridad</h4>
+                            <p>Protección contra ataques y certificados SSL incluidos</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-search"></i> SEO Integrado</h4>
+                            <p>Optimización desde el código para mejor posicionamiento</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top:20px;"><strong>💰 Inversión desde $150.000 ARS | ⏱️ Tiempo: 2-6 semanas | ✅ Garantía: 30 días</strong></p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top:15px;"><i class="fas fa-calendar-check"></i> Solicitar Presupuesto Personalizado</a>
+                </div>
+
+                <!-- Software & IA -->
+                <div class="tab-panel" id="panel-software">
+                    <h3><i class="fas fa-robot"></i> Software & Inteligencia Artificial</h3>
+                    <p>Desarrollamos sistemas inteligentes que automatizan procesos, toman decisiones y optimizan tu negocio.</p>
+                    <ul>
+                        <li>Software empresarial a medida (ERP, CRM, SCM)</li>
+                        <li>Modelos de IA para análisis predictivo y toma de decisiones</li>
+                        <li>Chatbots inteligentes para atención al cliente 24/7</li>
+                        <li>Sistemas de recomendación personalizados</li>
+                        <li>Análisis de datos y dashboards ejecutivos</li>
+                        <li>Migración y modernización de sistemas legados</li>
+                    </ul>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <h4><i class="fas fa-brain"></i> IA Personalizada</h4>
+                            <p>Modelos entrenados específicamente para tu industria</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-chart-line"></i> Analytics</h4>
+                            <p>Dashboards con métricas clave para tu negocio</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-sync-alt"></i> Integración</h4>
+                            <p>Conectamos con tus sistemas existentes</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-user-cog"></i> Personalización</h4>
+                            <p>Desarrollo 100% adaptado a tus necesidades</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top:20px;"><strong>💰 Inversión desde $300.000 ARS | ⏱️ Tiempo: 4-12 semanas | ✅ Garantía: 60 días</strong></p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top:15px;"><i class="fas fa-robot"></i> Solicitar Demo de IA para Mi Empresa</a>
+                </div>
+
+                <!-- Automatización -->
+                <div class="tab-panel" id="panel-automatizacion">
+                    <h3><i class="fas fa-cogs"></i> Automatización & Bots</h3>
+                    <p>Automatizamos tus procesos repetitivos para que tu equipo se enfoque en lo que realmente importa.</p>
+                    <ul>
+                        <li>Scripts personalizados para automatizar tareas específicas</li>
+                        <li>Bots para redes sociales, atención al cliente y ventas</li>
+                        <li>Automatización de procesos empresariales (RPA)</li>
+                        <li>Workflows automatizados entre diferentes sistemas</li>
+                        <li>Integración API entre plataformas</li>
+                        <li>Monitoreo y alertas automáticas</li>
+                    </ul>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <h4><i class="fas fa-code"></i> Scripts Personalizados</h4>
+                            <p>Desarrollo de scripts específicos para tus necesidades</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-robot"></i> Bots Inteligentes</h4>
+                            <p>Chatbots y asistentes virtuales 24/7</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-random"></i> Integración Total</h4>
+                            <p>Conectamos todas tus herramientas y sistemas</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-chart-bar"></i> Reportes Automáticos</h4>
+                            <p>Generación y envío automático de reportes</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top:20px;"><strong>💰 Inversión desde $80.000 ARS | ⏱️ Tiempo: 1-4 semanas | ✅ Garantía: 30 días</strong></p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top:15px;"><i class="fas fa-cogs"></i> Solicitar Análisis de Automatización Gratis</a>
+                </div>
+
+                <!-- Infraestructura -->
+                <div class="tab-panel" id="panel-infra">
+                    <h3><i class="fas fa-server"></i> Infraestructura & Hosting</h3>
+                    <p>Infraestructura robusta, segura y escalable para que tu negocio siempre esté online.</p>
+                    <ul>
+                        <li>Data Center local con redundancia y seguridad física</li>
+                        <li>Servidores dedicados de alto rendimiento</li>
+                        <li>VPS a medida con recursos escalables</li>
+                        <li>Hosting administrado con soporte 24/7</li>
+                        <li>Dominios personalizados y gestión DNS</li>
+                        <li>Backups automatizados y planes de recuperación</li>
+                    </ul>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <h4><i class="fas fa-database"></i> Data Center Propio</h4>
+                            <p>Infraestructura física en Argentina</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-tachometer-alt"></i> Alto Rendimiento</h4>
+                            <p>Servidores optimizados para velocidad</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-shield-alt"></i> Seguridad Máxima</h4>
+                            <p>Protección contra DDoS y ataques</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-expand-arrows-alt"></i> Escalabilidad</h4>
+                            <p>Crece según las necesidades de tu empresa</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top:20px;"><strong>💰 Hosting desde $15.000 ARS/mes | ⏱️ Migración gratuita | ✅ 99.9% Uptime garantizado</strong></p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top:15px;"><i class="fas fa-server"></i> Solicitar Auditoría de Infraestructura Gratis</a>
+                </div>
+
+                <!-- E-commerce -->
+                <div class="tab-panel" id="panel-ecommerce">
+                    <h3><i class="fas fa-shopping-cart"></i> E-commerce & Tiendas Online</h3>
+                    <p>Tiendas online que venden las 24 horas, los 365 días del año, con integración completa.</p>
+                    <ul>
+                        <li>Tiendas online con carrito y checkout optimizado</li>
+                        <li>Integración con Mercado Pago, tarjetas y transferencias</li>
+                        <li>Sistemas de stock y logística en tiempo real</li>
+                        <li>Marketing automation para recuperación de carritos</li>
+                        <li>Apps móviles para compras desde celular</li>
+                        <li>Analytics avanzado de ventas y comportamiento</li>
+                    </ul>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <h4><i class="fas fa-bolt"></i> Conversión Alta</h4>
+                            <p>Diseño optimizado para maximizar ventas</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-mobile-alt"></i> Mobile First</h4>
+                            <p>+70% de ventas vienen desde móviles</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-sync-alt"></i> Integración Total</h4>
+                            <p>Conectamos con tu ERP, stock y logística</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-chart-line"></i> Analytics</h4>
+                            <p>Reportes detallados de ventas y comportamiento</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top:20px;"><strong>💰 Inversión desde $250.000 ARS | ⏱️ Tiempo: 4-8 semanas | 📈 ROI promedio: 3 meses</strong></p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top:15px;"><i class="fas fa-shopping-cart"></i> Solicitar Análisis de E-commerce Gratis</a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================
+         TODOS LOS SERVICIOS
+    ========================== -->
+    <section class="all-services-section" id="todos-servicios">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Portafolio Completo</span>
+                <h2 class="section-title">+20 Servicios Especializados</h2>
+                <p class="section-description">Todo lo que tu empresa necesita en un solo lugar</p>
+            </div>
+
+            <div class="services-grid">
+
+                <!-- Desarrollo Web -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Sitios web corporativos, landing pages, aplicaciones web SPA/PWA con diseño responsive y SEO integrado.</p>
+                    <a href="#servicios" class="btn btn-secondary">Ver detalles</a>
+                </div>
+
+                <!-- Backend & Bases de Datos -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-database"></i></div>
+                    <h3>Backend & Bases de Datos</h3>
+                    <p>Desarrollo de APIs robustas, arquitectura de servidores, bases de datos SQL/NoSQL optimizadas y seguras.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Despliegue Web -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <h3>Despliegue Web</h3>
+                    <p>Puesta en producción, configuración de servidores, CDN, SSL, optimización de performance y monitoreo 24/7.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Software Personalizado -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Software Personalizado</h3>
+                    <p>Sistemas a medida para control de stock, gestión de personal, facturación, producción y logística.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Control de Stock -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-boxes"></i></div>
+                    <h3>Control de Stock</h3>
+                    <p>Sistemas de gestión de inventario, alertas automáticas, trazabilidad, integración con puntos de venta.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Control de Personal -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>Control de Personal</h3>
+                    <p>Sistemas de gestión de RRHH, control de asistencia, horarios, vacaciones y nómina automatizada.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Scripts Personalizados -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-terminal"></i></div>
+                    <h3>Scripts Personalizados</h3>
+                    <p>Desarrollo de scripts para automatización de tareas, procesamiento de datos, backups y reportes.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Bots & Automatización -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-robot"></i></div>
+                    <h3>Bots & Automatización</h3>
+                    <p>Chatbots para atención al cliente, bots para redes sociales, automatización de marketing y ventas.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Redes Sociales -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-hashtag"></i></div>
+                    <h3>Redes Sociales</h3>
+                    <p>Gestión de redes sociales, contenido estratégico, community management, anuncios y analítica.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Data Center -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-building"></i></div>
+                    <h3>Data Center</h3>
+                    <p>Infraestructura física propia en Argentina, redundancia, seguridad física y monitoreo 24/7.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Servidores Dedicados -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3>Servidores Dedicados</h3>
+                    <p>Servidores físicos exclusivos para tu empresa, máximo rendimiento y control total.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- VPS a Medida -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-cloud"></i></div>
+                    <h3>VPS a Medida</h3>
+                    <p>Servidores virtuales privados con recursos escalables según tus necesidades de crecimiento.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Hosting a Medida -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-hdd"></i></div>
+                    <h3>Hosting a Medida</h3>
+                    <p>Planes de hosting optimizados para WordPress, e-commerce, aplicaciones y sitios corporativos.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Dominios Personalizados -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Dominios Personalizados</h3>
+                    <p>Registro de dominios .com.ar, .com, .net, gestión DNS, redirecciones y protección de marca.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Inteligencia Artificial -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Modelos predictivos, chatbots inteligentes, análisis de datos, reconocimiento de patrones.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- E-commerce -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <h3>E-commerce</h3>
+                    <p>Tiendas online completas, pasarelas de pago, gestión de stock, logística y marketing integrado.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Marketing Digital -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3>Marketing Digital</h3>
+                    <p>SEO, SEM, email marketing, campañas en redes sociales, inbound marketing y analítica.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+                <!-- Consultoría Tecnológica -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Consultoría Tecnológica</h3>
+                    <p>Diagnóstico digital, planificación estratégica, auditorías tecnológicas y transformación digital.</p>
+                    <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+                </div>
+
+            </div>
+
+            <div style="text-align:center; margin-top:50px;">
+                <a href="#contacto" class="btn btn-primary" style="padding:18px 40px; font-size:18px;">
+                    <i class="fas fa-calendar-alt"></i> Solicitar Consultoría Gratuita Personalizada
+                </a>
+                <p style="margin-top:15px; color:var(--text-muted); font-size:14px;">Sin compromiso - Análisis completo de tus necesidades</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================
+         PROCESO
+    ========================== -->
+    <section class="process-section" id="proceso">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Nuestro Método</span>
+                <h2 class="section-title">Proceso de Trabajo Garantizado</h2>
+                <p class="section-description">Metodología probada que asegura resultados y satisfacción total.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-number">1</div>
+                    <h3>Consulta & Diagnóstico</h3>
+                    <p>Análisis gratuito de tus necesidades, objetivos y presupuesto. Definimos el alcance juntos.</p>
+                </div>
+
+                <div class="process-card">
+                    <div class="process-number">2</div>
+                    <h3>Propuesta & Cotización</h3>
+                    <p>Te presentamos un plan detallado con tiempos, costos y resultados esperados. Sin sorpresas.</p>
+                </div>
+
+                <div class="process-card">
+                    <div class="process-number">3</div>
+                    <h3>Desarrollo & Comunicación</h3>
+                    <p>Trabajamos en sprints con entregas semanales. Estás involucrado en cada etapa.</p>
+                </div>
+
+                <div class="process-card">
+                    <div class="process-number">4</div>
+                    <h3>Implementación & Soporte</h3>
+                    <p>Lanzamiento controlado, capacitación y soporte continuo. Tu éxito es nuestro éxito.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================
+         PORTFOLIO
+    ========================== -->
+    <section class="portfolio-section" id="proyectos">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Casos de Éxito</span>
+                <h2 class="section-title">Proyectos Realizados</h2>
+                <p class="section-description">Algunos de los proyectos que hemos desarrollado para empresas argentinas.</p>
+            </div>
+
+            <div class="portfolio-grid">
+
+                <div class="portfolio-card" data-project="tienda-ia">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Tienda Online con IA">
+                    <h4>Tienda Online con IA</h4>
+                    <p>Recomendaciones inteligentes + automatización de ventas.</p>
+                    <div class="project-actions">
+                        <button class="btn btn-secondary project-btn" data-project="tienda-ia">Ver proyecto</button>
+                        <a href="#contacto" class="btn btn-primary">Solicitar similar</a>
+                    </div>
+                    <div class="project-detail" id="detail-tienda-ia">
+                        <h5><i class="fas fa-store"></i> Detalles del Proyecto:</h5>
+                        <p><strong>Cliente:</strong> Moda Argentina - Cadena de indumentaria con 12 sucursales.</p>
+                        <p><strong>Desafío:</strong> Migrar de venta física tradicional a e-commerce competitivo con personalización.</p>
+                        <p><strong>Solución:</strong></p>
+                        <ul>
+                            <li>Tienda online con motor de recomendación personalizado basado en IA</li>
+                            <li>Sistema de automatización de emails post-compra y recuperación de carrito</li>
+                            <li>Integración con sistemas de stock en tiempo real</li>
+                            <li>Dashboard de analytics con métricas de conversión</li>
+                            <li>Pasarela de pagos con todas las opciones locales</li>
+                        </ul>
+                        <p><strong>Resultados:</strong> +220% de aumento en conversiones en 6 meses, reducción del 70% en consultas repetitivas al área de ventas, y aumento del 35% en ticket promedio.</p>
+                        <p><strong>Inversión:</strong> $280.000 ARS | <strong>ROI:</strong> 3 meses</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-project="erp-industrial">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1200&q=80" alt="Sistema ERP Industrial">
+                    <h4>Sistema ERP Industrial</h4>
+                    <p>Producción, logística y administración integrada.</p>
+                    <div class="project-actions">
+                        <button class="btn btn-secondary project-btn" data-project="erp-industrial">Ver proyecto</button>
+                        <a href="#contacto" class="btn btn-primary">Solicitar similar</a>
+                    </div>
+                    <div class="project-detail" id="detail-erp-industrial">
+                        <h5><i class="fas fa-industry"></i> Detalles del Proyecto:</h5>
+                        <p><strong>Cliente:</strong> Fábrica de alimentos con producción masiva.</p>
+                        <p><strong>Desafío:</strong> Sistemas desconectados, información duplicada y falta de trazabilidad.</p>
+                        <p><strong>Solución:</strong></p>
+                        <ul>
+                            <li>ERP a medida integrando producción, stock, logística y facturación</li>
+                            <li>Sistema de trazabilidad de lotes y control de calidad</li>
+                            <li>Dashboard en tiempo real con KPIs de producción</li>
+                            <li>Integración con balanzas industriales y scanners</li>
+                            <li>Facturación electrónica AFIP automática</li>
+                        </ul>
+                        <p><strong>Resultados:</strong> Reducción del 70% en errores de carga, optimización del 40% en tiempo de producción, y visibilidad completa de la cadena de suministro.</p>
+                        <p><strong>Inversión:</strong> $450.000 ARS | <strong>ROI:</strong> 4 meses</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-project="app-delivery">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=80" alt="App de Delivery">
+                    <h4>App de Delivery con Bots</h4>
+                    <p>Seguimiento en tiempo real + chatbot de atención.</p>
+                    <div class="project-actions">
+                        <button class="btn btn-secondary project-btn" data-project="app-delivery">Ver proyecto</button>
+                        <a href="#contacto" class="btn btn-primary">Solicitar similar</a>
+                    </div>
+                    <div class="project-detail" id="detail-app-delivery">
+                        <h5><i class="fas fa-motorcycle"></i> Detalles del Proyecto:</h5>
+                        <p><strong>Cliente:</strong> Restaurante gourmet con entrega propia.</p>
+                        <p><strong>Desafío:</strong> Competir con apps de delivery masivas ofreciendo mejor experiencia.</p>
+                        <p><strong>Solución:</strong></p>
+                        <ul>
+                            <li>App nativa iOS/Android con seguimiento en tiempo real</li>
+                            <li>Chatbot inteligente para atención al cliente 24/7</li>
+                            <li>Sistema de puntos y programa de referidos</li>
+                            <li>Integración con cocina para optimización de tiempos</li>
+                            <li>Push notifications con ofertas personalizadas</li>
+                        </ul>
+                        <p><strong>Resultados:</strong> Aumento del 35% en ticket promedio, incremento del 50% en recompra, y reducción del 60% en llamadas de seguimiento.</p>
+                        <p><strong>Inversión:</strong> $320.000 ARS | <strong>ROI:</strong> 2.5 meses</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-project="portal-financiero">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Portal Corporativo Financiero">
+                    <h4>Portal Corporativo Financiero</h4>
+                    <p>Dashboard avanzado + área privada + data center propio.</p>
+                    <div class="project-actions">
+                        <button class="btn btn-secondary project-btn" data-project="portal-financiero">Ver proyecto</button>
+                        <a href="#contacto" class="btn btn-primary">Solicitar similar</a>
+                    </div>
+                    <div class="project-detail" id="detail-portal-financiero">
+                        <h5><i class="fas fa-chart-line"></i> Detalles del Proyecto:</h5>
+                        <p><strong>Cliente:</strong> Empresa financiera con cartera de clientes corporativos.</p>
+                        <p><strong>Desafío:</strong> Procesos manuales para entrega de documentación y falta de autoservicio.</p>
+                        <p><strong>Solución:</strong></p>
+                        <ul>
+                            <li>Portal corporativo con área privada por cliente</li>
+                            <li>Sistema de visualización de inversiones en tiempo real</li>
+                            <li>Hosting en nuestro data center con máxima seguridad</li>
+                            <li>Dashboard con métricas personalizadas por perfil</li>
+                            <li>Integración con sistemas de facturación y contabilidad</li>
+                        </ul>
+                        <p><strong>Resultados:</strong> Reducción del 85% en solicitudes por email, aumento del 40% en satisfacción del cliente, y optimización de procesos internos.</p>
+                        <p><strong>Inversión:</strong> $380.000 ARS | <strong>ROI:</strong> 3 meses</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align:center; margin-top:50px;">
+                <a href="#contacto" class="btn btn-primary" style="padding:18px 40px; font-size:18px;">
+                    <i class="fas fa-lightbulb"></i> ¿Tienes un proyecto similar? ¡Hablemos!
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================
+         TESTIMONIOS (CARRUSEL)
+    ========================== -->
+    <section class="testimonials-section" id="testimonios">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Testimonios Reales</span>
+                <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+                <p class="section-description">Empresas argentinas que ya transformaron su negocio con Ultra Link Argentina.</p>
+            </div>
+
+            <div class="testimonial-card">
+                <p id="testimonial-text">
+                    "Ultra Link Argentina aumentó nuestras ventas un 300% con la nueva tienda online. El equipo entendió exactamente lo que necesitábamos y entregó más de lo esperado. ¡Recomiendo 100%!"
+                </p>
+                <h4 id="testimonial-author">- María Rodríguez, CEO de Moda Argentina</h4>
+
+                <div class="testimonial-nav">
+                    <button id="testimonial-prev"><i class="fas fa-chevron-left"></i> Anterior</button>
+                    <span id="testimonial-counter">1 / 10</span>
+                    <button id="testimonial-next">Siguiente <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================
+         CONTACTO
+    ========================== -->
+    <section class="contact-section" id="contacto">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Contacto Directo</span>
+                <h2 class="section-title">¡Hablemos de tu proyecto!</h2>
+                <p class="section-description">Solicita tu consultoría gratuita. Sin compromiso, solo resultados.</p>
+            </div>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Nombre completo *" required>
+                <input type="email" id="email" placeholder="Email *" required>
+                <input type="tel" id="phone" placeholder="Teléfono (opcional)">
+                <input type="text" id="company" placeholder="Empresa (opcional)">
+                <select id="service" required>
+                    <option value="">Seleccionar servicio de interés *</option>
+                    <option value="web">Desarrollo Web</option>
+                    <option value="backend">Backend & Bases de Datos</option>
+                    <option value="despliegue">Despliegue Web</option>
+                    <option value="software">Software Personalizado</option>
+                    <option value="stock">Control de Stock</option>
+                    <option value="personal">Control de Personal</option>
+                    <option value="scripts">Scripts Personalizados</option>
+                    <option value="bots">Bots & Automatización</option>
+                    <option value="redes">Redes Sociales</option>
+                    <option value="datacenter">Data Center</option>
+                    <option value="servidores">Servidores Dedicados</option>
+                    <option value="vps">VPS a Medida</option>
+                    <option value="hosting">Hosting a Medida</option>
+                    <option value="dominios">Dominios Personalizados</option>
+                    <option value="ia">Inteligencia Artificial</option>
+                    <option value="ecommerce">E-commerce</option>
+                    <option value="marketing">Marketing Digital</option>
+                    <option value="consultoria">Consultoría Tecnológica</option>
+                </select>
+                <textarea id="message" placeholder="Cuéntanos sobre tu proyecto, necesidades y objetivos... *" required></textarea>
+
+                <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Solicitar Consultoría Gratuita</button>
+                <p style="text-align:center; margin-top:15px; color:var(--text-muted); font-size:14px;">
+                    <i class="fas fa-clock"></i> Te responderemos en menos de 24 horas
+                </p>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Ultra Link Argentina</h3>
+                    <p>+16 años transformando empresas argentinas con tecnología de vanguardia. Tu socio estratégico en digitalización.</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Corrientes 2495, Buenos Aires</p>
+                    <p><i class="fas fa-phone"></i> +54 9 376 515 506</p>
+                    <p><i class="fas fa-envelope"></i> ultralinkargentinacontacto@gmail.com</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Servicios Principales</h3>
+                    <ul>
+                        <li><a href="#servicios"><i class="fas fa-code"></i> Desarrollo Web</a></li>
+                        <li><a href="#servicios"><i class="fas fa-robot"></i> Software & IA</a></li>
+                        <li><a href="#servicios"><i class="fas fa-cogs"></i> Automatización</a></li>
+                        <li><a href="#servicios"><i class="fas fa-server"></i> Infraestructura</a></li>
+                        <li><a href="#servicios"><i class="fas fa-shopping-cart"></i> E-commerce</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Servicios Especializados</h3>
+                    <ul>
+                        <li><a href="#todos-servicios"><i class="fas fa-database"></i> Backend & Bases de Datos</a></li>
+                        <li><a href="#todos-servicios"><i class="fas fa-terminal"></i> Scripts Personalizados</a></li>
+                        <li><a href="#todos-servicios"><i class="fas fa-robot"></i> Bots & Automatización</a></li>
+                        <li><a href="#todos-servicios"><i class="fas fa-building"></i> Data Center</a></li>
+                        <li><a href="#todos-servicios"><i class="fas fa-boxes"></i> Control de Stock</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contacto Rápido</h3>
+                    <p>¿Listo para transformar tu empresa?</p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top:15px; display:inline-block;">
+                        <i class="fas fa-rocket"></i> Contactar Ahora
+                    </a>
+                    <div style="margin-top:20px;">
+                        <a href="#" style="color:var(--text-muted); margin-right:15px;"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" style="color:var(--text-muted); margin-right:15px;"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" style="color:var(--text-muted); margin-right:15px;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color:var(--text-muted);"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2008-2025 Ultra Link Argentina S.A. Todos los derechos reservados.</p>
+                <p style="margin-top:10px; font-size:13px;">CUIT: 30-30549828-9 | Legajo: 157364/2008</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+/* ============================================================
+   INICIALIZACIÓN COMPLETA - ULTRA LINK ARGENTINA
+============================================================ */
+document.addEventListener('DOMContentLoaded', function() {
+    
+    /* ============================================================
+       MOBILE MENU
+    ============================================================ */
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const mobileOverlay = document.getElementById("mobileOverlay");
+
+    if (menuToggle && mobileMenu && mobileOverlay) {
+        menuToggle.addEventListener("click", () => {
+            mobileMenu.classList.add("active");
+            mobileOverlay.classList.add("active");
+            document.body.style.overflow = "hidden";
+        });
+
+        mobileOverlay.addEventListener("click", closeMenu);
+        
+        document.querySelectorAll(".mobile-nav-link").forEach(link => {
+            link.addEventListener("click", closeMenu);
+        });
+
+        function closeMenu() {
+            mobileMenu.classList.remove("active");
+            mobileOverlay.classList.remove("active");
+            document.body.style.overflow = "";
+        }
+    }
+
+    /* ============================================================
+       NAV ACTIVE ON SCROLL
+    ============================================================ */
+    const sections = document.querySelectorAll("section[id]");
+    const navLinks = document.querySelectorAll(".nav-link, .mobile-nav-link");
+    
+    window.addEventListener("scroll", () => {
+        let scrollPos = window.scrollY + 100;
+        
+        sections.forEach(s => {
+            if (scrollPos >= s.offsetTop && scrollPos < s.offsetTop + s.offsetHeight) {
+                const id = s.getAttribute("id");
+                
+                navLinks.forEach(a => a.classList.remove("active"));
+                
+                const desktopLink = document.querySelector(`.nav-link[href="#${id}"]`);
+                const mobileLink = document.querySelector(`.mobile-nav-link[href="#${id}"]`);
+                
+                if (desktopLink) desktopLink.classList.add("active");
+                if (mobileLink) mobileLink.classList.add("active");
+            }
+        });
+
+        const header = document.getElementById("header");
+        if (window.scrollY > 80) {
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+    });
+
+    /* ============================================================
+       TABS PRINCIPALES
+    ============================================================ */
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const panels = document.querySelectorAll(".tab-panel");
+    
+    if (tabBtns.length > 0 && panels.length > 0) {
+        tabBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                const id = btn.dataset.tab;
+                
+                // Quitar active de todos los botones
+                tabBtns.forEach(b => b.classList.remove("active"));
+                // Agregar active al botón clickeado
+                btn.classList.add("active");
+                
+                // Ocultar todos los paneles
+                panels.forEach(p => p.classList.remove("active"));
+                
+                // Mostrar el panel correspondiente
+                const panel = document.getElementById("panel-" + id);
+                if (panel) {
+                    panel.classList.add("active");
+                }
+            });
+        });
+        
+        // Asegurar que el primer tab esté activo al cargar
+        const firstTab = document.querySelector('.tab-btn.active');
+        if (firstTab) {
+            firstTab.click();
+        }
+    }
+
+    /* ============================================================
+       PORTFOLIO: VER PROYECTO
+    ============================================================ */
+    const projectButtons = document.querySelectorAll(".project-btn");
+    
+    if (projectButtons.length > 0) {
+        projectButtons.forEach(btn => {
+            btn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                const projectId = btn.dataset.project;
+                const detail = document.getElementById("detail-" + projectId);
+                
+                if (!detail) return;
+                
+                const isOpen = detail.classList.contains("active");
+                
+                // Cerrar todos los detalles primero
+                document.querySelectorAll('.project-detail').forEach(d => {
+                    d.classList.remove('active');
+                });
+                
+                // Resetear textos de botones
+                document.querySelectorAll('.project-btn').forEach(b => {
+                    b.textContent = "Ver proyecto";
+                });
+                
+                // Si no estaba abierto, abrirlo
+                if (!isOpen) {
+                    detail.classList.add("active");
+                    btn.textContent = "Ocultar detalles";
+                    
+                    // Scroll suave al detalle
+                    detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                } else {
+                    btn.textContent = "Ver proyecto";
+                }
+            });
+        });
+        
+        // Cerrar detalles al hacer clic fuera
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.project-btn') && !e.target.closest('.project-detail')) {
+                document.querySelectorAll('.project-detail').forEach(d => {
+                    d.classList.remove('active');
+                });
+                document.querySelectorAll('.project-btn').forEach(b => {
+                    b.textContent = "Ver proyecto";
+                });
+            }
+        });
+    }
+
+    /* ============================================================
+       TESTIMONIOS: CARRUSEL
+    ============================================================ */
+    const testimonials = [
+        {
+            text: "Ultra Link Argentina aumentó nuestras ventas un 300% con la nueva tienda online. El equipo entendió exactamente lo que necesitábamos y entregó más de lo esperado. ¡Recomiendo 100%!",
+            author: "- María Rodríguez, CEO de Moda Argentina"
+        },
+        {
+            text: "Implementamos un sistema de control de stock con Ultra Link Argentina y redujimos nuestros errores de inventario en un 90%. La inversión se recuperó en solo 2 meses.",
+            author: "- Carlos Méndez, Gerente de Logística Industrial"
+        },
+        {
+            text: "Los bots de atención al cliente que desarrollaron nos permitieron atender 3 veces más consultas sin aumentar personal. La tecnología realmente transformó nuestro servicio.",
+            author: "- Laura Gómez, Directora de Operaciones"
+        },
+        {
+            text: "Migramos nuestro data center completo con Ultra Link Argentina. Cero downtime, mayor seguridad y un 40% de ahorro en costos mensuales. Excelente servicio.",
+            author: "- Ricardo Fernández, CTO de Fintech Argentina"
+        },
+        {
+            text: "El software personalizado para control de personal nos ahorra más de 50 horas administrativas por mes. La eficiencia aumentó significativamente.",
+            author: "- Ana Torres, Gerente de RRHH"
+        },
+        {
+            text: "Los scripts personalizados que crearon automatizaron procesos que hacíamos manualmente por años. Ahora tenemos más tiempo para el negocio principal.",
+            author: "- Pablo Sánchez, Dueño de PyME Manufacturera"
+        },
+        {
+            text: "Nuestro VPS a medida con Ultra Link Argentina nos da el rendimiento que necesitamos a un costo accesible. El soporte técnico es excepcional.",
+            author: "- Diego López, Desarrollador Senior"
+        },
+        {
+            text: "El despliegue web de nuestra aplicación fue impecable. Configuraron todo para máxima velocidad y seguridad. Muy profesionales.",
+            author: "- Valeria Castro, Product Manager"
+        },
+        {
+            text: "La consultoría tecnológica nos ayudó a tomar decisiones clave que ahorraron miles de dólares. Son verdaderos socios estratégicos.",
+            author: "- Marcos Ríos, Director de Tecnología"
+        },
+        {
+            text: "Desarrollamos 3 proyectos diferentes con Ultra Link Argentina y en todos superaron expectativas. Calidad, compromiso y resultados.",
+            author: "- Sandra Ortiz, CEO de Grupo Retail"
+        }
+    ];
+
+    let testimonialIndex = 0;
+
+    const testimonialTextEl = document.getElementById("testimonial-text");
+    const testimonialAuthorEl = document.getElementById("testimonial-author");
+    const testimonialCounterEl = document.getElementById("testimonial-counter");
+    const testimonialPrevBtn = document.getElementById("testimonial-prev");
+    const testimonialNextBtn = document.getElementById("testimonial-next");
+
+    function renderTestimonial() {
+        if (testimonialTextEl && testimonialAuthorEl && testimonialCounterEl) {
+            const t = testimonials[testimonialIndex];
+            testimonialTextEl.textContent = `"${t.text}"`;
+            testimonialAuthorEl.textContent = t.author;
+            testimonialCounterEl.textContent = (testimonialIndex + 1) + " / " + testimonials.length;
+        }
+    }
+
+    if (testimonialPrevBtn && testimonialNextBtn) {
+        testimonialPrevBtn.addEventListener("click", () => {
+            testimonialIndex = (testimonialIndex - 1 + testimonials.length) % testimonials.length;
+            renderTestimonial();
+        });
+
+        testimonialNextBtn.addEventListener("click", () => {
+            testimonialIndex = (testimonialIndex + 1) % testimonials.length;
+            renderTestimonial();
+        });
+
+        // Inicializar
+        renderTestimonial();
+
+        // Auto-rotación cada 8 segundos
+        setInterval(() => {
+            testimonialIndex = (testimonialIndex + 1) % testimonials.length;
+            renderTestimonial();
+        }, 8000);
+    }
+
+    /* ============================================================
+       FORMULARIO DE CONTACTO
+    ============================================================ */
+    const contactForm = document.getElementById("contactForm");
+    if (contactForm) {
+        contactForm.addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const phone = document.getElementById("phone")?.value.trim() || "";
+            const company = document.getElementById("company").value.trim();
+            const serviceSelect = document.getElementById("service");
+            const service = serviceSelect ? serviceSelect.value : "";
+            const serviceText = serviceSelect ? serviceSelect.options[serviceSelect.selectedIndex].text : "";
+            const message = document.getElementById("message").value.trim();
+
+            // Validación básica
+            if (!name || !email || !service || !message) {
+                alert("Por favor complete todos los campos requeridos (*) para poder ayudarte mejor.");
+                return;
+            }
+
+            // Crear mensaje para WhatsApp
+            let whatsappMsg = `*🚀 NUEVA CONSULTA - ULTRA LINK ARGENTINA*\n\n`;
+            whatsappMsg += `*👤 Nombre:* ${name}\n`;
+            whatsappMsg += `*📧 Email:* ${email}\n`;
+            if (phone) whatsappMsg += `*📱 Teléfono:* ${phone}\n`;
+            if (company) whatsappMsg += `*🏢 Empresa:* ${company}\n`;
+            whatsappMsg += `*🎯 Servicio de interés:* ${serviceText}\n\n`;
+            whatsappMsg += `*💬 Mensaje:*\n${message}\n\n`;
+            whatsappMsg += `📅 _Solicita consultoría gratuita_\n`;
+            whatsappMsg += `📍 _Av. Corrientes 2495, Buenos Aires_\n`;
+            whatsappMsg += `🌐 _www.ultralinkargentina.com_`;
+
+            // Codificar para URL
+            const encodedMsg = encodeURIComponent(whatsappMsg);
+            const url = `https://wa.me/5493764515506?text=${encodedMsg}`;
+            
+            // Abrir WhatsApp
+            window.open(url, "_blank");
+            
+            // Resetear formulario
+            contactForm.reset();
+            
+            // Mostrar confirmación
+            alert("¡Gracias por confiar en Ultra Link Argentina! 🚀\n\nSe abrirá WhatsApp para coordinar tu consultoría gratuita.\n\nTe contactaremos en menos de 24 horas.");
+        });
+    }
+
+    /* ============================================================
+       CHATBOT NEXUS - MEJORADO CON ENFOQUE VENDEDOR
+    ============================================================ */
+    function initChat() {
+        // Crear botón del chatbot
+        const chatButton = document.createElement("div");
+        chatButton.id = "nexusButton";
+        chatButton.innerHTML = '<i class="fas fa-comment-dots"></i>';
+        chatButton.title = "Chat con Nexus - Asistente Ultra Link Argentina";
+        document.body.appendChild(chatButton);
+
+        // Crear ventana del chatbot
+        const chatWindow = document.createElement("div");
+        chatWindow.id = "nexusWindow";
+        chatWindow.innerHTML = `
+            <div id="nexusHeader">
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <div style="width:40px; height:40px; background:white; border-radius:50%; display:flex; align-items:center; justify-content:center; color:#8B5CF6; font-size:20px;">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div>
+                        <strong style="font-size:16px;">Nexus - Ultra Link Argentina</strong><br>
+                        <small style="opacity:0.9;">Asistente IA especializado en soluciones tecnológicas</small>
+                    </div>
+                </div>
+                <button id="nexusClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="nexusMessages"></div>
+            <div id="nexusInputContainer">
+                <input id="nexusInput" type="text" placeholder="Escribe tu pregunta o selecciona una opción...">
+                <button id="nexusSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        `;
+        document.body.appendChild(chatWindow);
+
+        // Referencias a elementos
+        const nexusClose = document.getElementById("nexusClose");
+        const nexusSend = document.getElementById("nexusSend");
+        const nexusInput = document.getElementById("nexusInput");
+        const nexusMessages = document.getElementById("nexusMessages");
+
+        // Estado del chat
+        let isChatOpen = false;
+        let currentMenu = 'main';
+
+        // Respuestas predefinidas del chatbot (enfoque vendedor)
+        const responses = {
+            welcome: `¡Hola! Soy **Nexus**, el asistente IA de **Ultra Link Argentina** 🚀\n\nCon más de 16 años transformando empresas argentinas, te ayudo a encontrar la solución tecnológica perfecta para tu negocio.\n\n*¿En qué puedo ayudarte hoy?*`,
+
+            servicios: `**🎯 NUESTROS SERVICIOS PRINCIPALES:**\n\n💰 *Desde $80.000 ARS* | ⏱️ *1-8 semanas* | ✅ *30-60 días de garantía*\n\n1️⃣ **Desarrollo Web** - Sitios que convierten\n2️⃣ **Software & IA** - Sistemas inteligentes\n3️⃣ **Automatización** - Bots y scripts\n4️⃣ **Infraestructura** - Hosting y servidores\n5️⃣ **E-commerce** - Tiendas que venden 24/7\n\n*¿Cuál te interesa más?*`,
+
+            precios: `**💰 NUESTRAS INVERSIONES (ARS):**\n\n🔹 *Scripts Personalizados:* desde $80.000\n🔹 *Desarrollo Web:* desde $150.000\n🔹 *E-commerce:* desde $250.000\n🔹 *Software & IA:* desde $300.000\n🔹 *Infraestructura:* desde $15.000/mes\n\n📈 **ROI promedio:** 2-4 meses\n✅ **Garantía de satisfacción:** 30-60 días\n\n*¿Te gustaría recibir un presupuesto personalizado sin compromiso?*`,
+
+            casos_exito: `**🏆 CASOS DE ÉXITO RECIENTES:**\n\n🛍️ *Moda Argentina:* +300% ventas online\n🏭 *Fábrica Alimentos:* -70% errores stock\n🚚 *Delivery Gourmet:* +35% ticket promedio\n🏦 *Financiera:* -85% consultas manuales\n\n📊 **Resultados comprobados en +280 proyectos**\n💼 **98% de satisfacción de clientes**\n\n*¿Te interesa ver detalles de algún proyecto específico?*`,
+
+            proceso: `**🔄 NUESTRO PROCESO GARANTIZADO:**\n\n1️⃣ **Consulta Gratuita** - Analizamos tus necesidades\n2️⃣ **Propuesta Clara** - Presupuesto sin sorpresas\n3️⃣ **Desarrollo Ágil** - Entregas semanales\n4️⃣ **Implementación** + Soporte continuo\n\n⏱️ **Tiempos promedio:**\n• Landing page: 1-2 semanas\n• E-commerce: 4-8 semanas\n• Software: 8-16 semanas\n\n*¿Listo para comenzar tu proyecto?*`,
+
+            contacto: `**📞 CONTACTO DIRECTO:**\n\n📍 *Oficina:* Av. Corrientes 2495, Buenos Aires\n📱 *WhatsApp:* +54 9 376-515-506\n📧 *Email:* ultralinkargentinacontacto@gmail.com\n🌐 *Web:* www.ultralinkargentina.com\n\n🕒 **Horario de atención:**\nLunes a Viernes: 9:00 a 18:00\nSábados: 10:00 a 13:00\n\n*¿Prefieres que te contactemos nosotros?*`,
+
+            consultoria: `**🎯 CONSULTORÍA TECNOLÓGICA GRATUITA**\n\nOfrecemos un análisis completo de tu negocio SIN COSTO:\n\n🔍 *Diagnóstico tecnológico*\n📊 *Análisis de oportunidades*\n🚀 *Plan de implementación*\n💰 *Estimación de ROI*\n\n*Beneficios:*\n✅ Sin compromiso\n✅ 100% personalizado\n✅ En menos de 48 horas\n\n*¿Te gustaría agendar tu consultoría gratuita?*`,
+
+            automatizacion: `**🤖 AUTOMATIZACIÓN & BOTS**\n\nAutomatizamos lo que consumes tiempo y recursos:\n\n• Scripts personalizados para tareas repetitivas\n• Bots de atención al cliente 24/7\n• Automatización de marketing y ventas\n• Integración entre sistemas\n• Reportes automáticos\n\n💰 *Inversión:* desde $80.000 ARS\n⏱️ *Tiempo:* 1-4 semanas\n📈 *Ahorro promedio:* 20 horas/semana\n\n*¿Qué proceso te gustaría automatizar?*`,
+
+            infraestructura: `**🖥️ INFRAESTRUCTURA COMPLETA**\n\nTodo lo que necesitas para estar siempre online:\n\n• Data Center propio en Argentina\n• Servidores dedicados de alto rendimiento\n• VPS a medida escalables\n• Hosting administrado con soporte 24/7\n• Dominios personalizados\n• Backups automáticos\n\n💰 *Hosting desde:* $15.000 ARS/mes\n✅ *Uptime garantizado:* 99.9%\n🔒 *Seguridad máxima:* protección DDoS\n\n*¿Necesitas migrar o mejorar tu infraestructura?*`
+        };
+
+        // Abrir/cerrar chat
+        chatButton.addEventListener("click", () => {
+            isChatOpen = !isChatOpen;
+            chatWindow.style.display = isChatOpen ? "flex" : "none";
+            
+            if (isChatOpen) {
+                nexusInput.focus();
+                // Mostrar mensaje de bienvenida si es la primera vez
+                if (nexusMessages.children.length === 0) {
+                    showMainMenu();
+                }
+            }
+        });
+
+        nexusClose.addEventListener("click", () => {
+            isChatOpen = false;
+            chatWindow.style.display = "none";
+        });
+
+        // Mostrar menú principal
+        function showMainMenu() {
+            nexusMessages.innerHTML = '';
+            addBotMessage(responses.welcome);
+            
+            setTimeout(() => {
+                const menuHTML = `
+                    <div class="nexus-message nexus-menu">
+                        <strong>Selecciona una opción:</strong>
+                        <div class="nexus-quick-buttons">
+                            <button class="nexus-btn" data-action="servicios">📱 Nuestros Servicios</button>
+                            <button class="nexus-btn" data-action="precios">💰 Precios & Inversión</button>
+                            <button class="nexus-btn" data-action="casos_exito">🏆 Casos de Éxito</button>
+                            <button class="nexus-btn" data-action="proceso">🔄 Proceso de Trabajo</button>
+                            <button class="nexus-btn" data-action="automatizacion">🤖 Automatización</button>
+                            <button class="nexus-btn" data-action="infraestructura">🖥️ Infraestructura</button>
+                            <button class="nexus-btn" data-action="consultoria">🎯 Consultoría Gratuita</button>
+                            <button class="nexus-btn" data-action="contacto">📞 Contacto Directo</button>
+                        </div>
+                    </div>
+                `;
+                
+                const menuDiv = document.createElement('div');
+                menuDiv.innerHTML = menuHTML;
+                nexusMessages.appendChild(menuDiv);
+                
+                // Agregar eventos a los botones
+                menuDiv.querySelectorAll('.nexus-btn').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const action = this.getAttribute('data-action');
+                        handleMenuAction(action);
+                    });
+                });
+                
+                nexusMessages.scrollTop = nexusMessages.scrollHeight;
+            }, 500);
+        }
+
+        // Manejar acciones del menú
+        function handleMenuAction(action) {
+            addUserMessage(getButtonText(action));
+            
+            setTimeout(() => {
+                if (responses[action]) {
+                    addBotMessage(responses[action]);
+                    
+                    // Mostrar botones de acción después de cada respuesta
+                    setTimeout(() => {
+                        showActionButtons(action);
+                    }, 800);
+                }
+            }, 800);
+        }
+
+        // Mostrar botones de acción específicos
+        function showActionButtons(context) {
+            let buttonsHTML = '';
+            
+            switch(context) {
+                case 'servicios':
+                    buttonsHTML = `
+                        <div class="nexus-message nexus-menu">
+                            <strong>¿Te interesa alguno de estos servicios?</strong>
+                            <div class="nexus-quick-buttons">
+                                <button class="nexus-btn" data-action="precios">💰 Ver precios</button>
+                                <button class="nexus-btn" data-action="consultoria">🎯 Consultoría gratis</button>
+                                <button class="nexus-btn" data-action="automatizacion">🤖 Automatización</button>
+                                <button class="nexus-btn" data-action="infraestructura">🖥️ Infraestructura</button>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'precios':
+                    buttonsHTML = `
+                        <div class="nexus-message nexus-menu">
+                            <strong>¿Qué te gustaría hacer?</strong>
+                            <div class="nexus-quick-buttons">
+                                <button class="nexus-btn" data-action="consultoria">🎯 Pedir presupuesto</button>
+                                <button class="nexus-btn" data-action="servicios">📱 Ver servicios</button>
+                                <button class="nexus-btn" data-action="contacto">📞 Hablar con humano</button>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'consultoria':
+                    buttonsHTML = `
+                        <div class="nexus-message nexus-menu">
+                            <strong>¡Excelente decisión! ¿Cómo prefieres contactarnos?</strong>
+                            <div class="nexus-quick-buttons">
+                                <button class="nexus-btn" onclick="window.open('https://wa.me/5491123456789?text=Hola,%20quiero%20agendar%20mi%20consultor%C3%ADa%20gratuita%20con%20Ultra%20Link%20Argentina', '_blank')">📱 WhatsApp ahora</button>
+                                <button class="nexus-btn" data-action="contacto">📞 Otros contactos</button>
+                                <button class="nexus-btn" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'}); isChatOpen=false; chatWindow.style.display='none';">📝 Formulario web</button>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                    
+                default:
+                    buttonsHTML = `
+                        <div class="nexus-message nexus-menu">
+                            <strong>¿Necesitas algo más?</strong>
+                            <div class="nexus-quick-buttons">
+                                <button class="nexus-btn" data-action="servicios">📱 Servicios</button>
+                                <button class="nexus-btn" data-action="precios">💰 Precios</button>
+                                <button class="nexus-btn" data-action="consultoria">🎯 Consultoría gratis</button>
+                                <button class="nexus-btn" data-action="contacto">📞 Contacto</button>
+                            </div>
+                        </div>
+                    `;
+            }
+            
+            const buttonsDiv = document.createElement('div');
+            buttonsDiv.innerHTML = buttonsHTML;
+            nexusMessages.appendChild(buttonsDiv);
+            
+            // Agregar eventos a los nuevos botones
+            buttonsDiv.querySelectorAll('.nexus-btn[data-action]').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const action = this.getAttribute('data-action');
+                    handleMenuAction(action);
+                });
+            });
+            
+            nexusMessages.scrollTop = nexusMessages.scrollHeight;
+        }
+
+        // Obtener texto del botón
+        function getButtonText(action) {
+            const texts = {
+                servicios: "Ver servicios",
+                precios: "Ver precios",
+                casos_exito: "Ver casos de éxito",
+                proceso: "Ver proceso de trabajo",
+                automatizacion: "Información sobre automatización",
+                infraestructura: "Información sobre infraestructura",
+                consultoria: "Solicitar consultoría gratuita",
+                contacto: "Ver información de contacto"
+            };
+            return texts[action] || action;
+        }
+
+        // Enviar mensaje
+        function sendMessage() {
+            const text = nexusInput.value.trim();
+            if (!text) return;
+
+            // Agregar mensaje del usuario
+            addUserMessage(text);
+            nexusInput.value = "";
+
+            // Respuesta automática
+            setTimeout(() => {
+                const response = generateResponse(text);
+                addBotMessage(response);
+                
+                // Mostrar menú después de respuesta
+                setTimeout(() => {
+                    showActionButtons('general');
+                }, 1000);
+            }, 1000);
+        }
+
+        nexusSend.addEventListener("click", sendMessage);
+        nexusInput.addEventListener("keypress", (e) => {
+            if (e.key === "Enter") sendMessage();
+        });
+
+        // Funciones de mensajes
+        function addUserMessage(text) {
+            const msgDiv = document.createElement("div");
+            msgDiv.className = "nexus-message nexus-user";
+            msgDiv.textContent = text;
+            nexusMessages.appendChild(msgDiv);
+            nexusMessages.scrollTop = nexusMessages.scrollHeight;
+        }
+
+        function addBotMessage(text) {
+            const msgDiv = document.createElement("div");
+            msgDiv.className = "nexus-message nexus-bot";
+            msgDiv.innerHTML = text.replace(/\n/g, '<br>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            nexusMessages.appendChild(msgDiv);
+            nexusMessages.scrollTop = nexusMessages.scrollHeight;
+        }
+
+        // Generar respuestas basadas en palabras clave (enfoque vendedor)
+        function generateResponse(userInput) {
+            const input = userInput.toLowerCase();
+            
+            // Palabras clave para ventas
+            if (input.includes('precio') || input.includes('cuesta') || input.includes('cuánto') || input.includes('inversión')) {
+                return responses.precios;
+            }
+            
+            if (input.includes('servicio') || input.includes('ofrecen') || input.includes('hacen')) {
+                return responses.servicios;
+            }
+            
+            if (input.includes('proyecto') || input.includes('caso') || input.includes('éxito') || input.includes('portfolio')) {
+                return responses.casos_exito;
+            }
+            
+            if (input.includes('proceso') || input.includes('cómo trabajan') || input.includes('metodología')) {
+                return responses.proceso;
+            }
+            
+            if (input.includes('contacto') || input.includes('teléfono') || input.includes('email') || input.includes('dirección')) {
+                return responses.contacto;
+            }
+            
+            if (input.includes('consultoría') || input.includes('asesoramiento') || input.includes('gratis') || input.includes('gratuita')) {
+                return responses.consultoria;
+            }
+            
+            if (input.includes('automatización') || input.includes('bot') || input.includes('script') || input.includes('automatizar')) {
+                return responses.automatizacion;
+            }
+            
+            if (input.includes('hosting') || input.includes('servidor') || input.includes('vps') || input.includes('data center') || input.includes('infraestructura')) {
+                return responses.infraestructura;
+            }
+            
+            if (input.includes('hola') || input.includes('buenas') || input.includes('buenos días')) {
+                return "¡Hola! 👋 Me alegra saludarte. Soy Nexus, tu asistente en Ultra Link Argentina. ¿En qué puedo ayudarte a transformar tu negocio con tecnología?";
+            }
+            
+            // Respuesta por defecto con enfoque vendedor
+            return `Entiendo que preguntas sobre "${userInput}". En Ultra Link Argentina tenemos la solución perfecta para ti. 🚀\n\n*¿Te gustaría conocer:*\n\n1️⃣ **Nuestros servicios** y cómo pueden ayudarte\n2️⃣ **Casos de éxito** reales en empresas como la tuya\n3️⃣ **Inversión requerida** y tiempo de implementación\n4️⃣ **Consultoría gratuita** para analizar tu caso específico\n\n*Selecciona una opción o cuéntame más sobre lo que necesitas.*`;
+        }
+    }
+
+    // Inicializar chatbot
+    initChat();
+
+});
+</script>
+
+</body>
+</html>
